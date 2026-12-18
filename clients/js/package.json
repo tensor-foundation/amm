@@ -71,7 +71,6 @@
     "typedoc-plugin-missing-exports": "^2.2.0",
     "typescript": "^5.4.2",
     "uuid": "^9.0.1",
-    "vercel": "^28.16.0",
     "ws": "^8.14.0"
   },
   "ava": {
