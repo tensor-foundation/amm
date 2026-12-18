@@ -1,7 +1,8 @@
 .anchor
 .amman
 .bin
-.cargo
+.cargo/*
+!.cargo/config.toml
 .crates
 .DS_Store
 **/.DS_Store
@@ -13,7 +14,6 @@ dist
 .amman
 .crates
 .bin
-.cargo
 .vscode
 examples/pnpm-lock.yaml
 examples/_test_examples.ts
